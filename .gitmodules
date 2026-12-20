@@ -115,20 +115,10 @@
 	branch = integration
 
 ####    Executor    ####
-[submodule "src/Executor/executor_tools"]
-	path = src/Executor/executor_tools
-	url = git@github.com:Biorobotica-UNAM/executor_tools.git
-	branch = integration
 [submodule "src/Executor/executor_manager"]
 	path = src/Executor/executor_manager
 	url = git@github.com:Biorobotica-UNAM/executor_manager.git
 	branch = integration
-[submodule "src/Executor/executor_worker"]
-	path = src/Executor/executor_worker
-	url = git@github.com:Biorobotica-UNAM/executor_worker.git
-	branch = integration
-
-####    Supervisor    ####
 [submodule "src/Supervisor/supervisor_manager"]
 	path = src/Supervisor/supervisor_manager
 	url = git@github.com:Biorobotica-UNAM/supervisor_manager.git
